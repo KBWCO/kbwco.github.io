@@ -7,6 +7,9 @@ note: This is the alphabetical listing of all cards. To find cards by set, see t
 {%- assign current_letter = "" -%}
 {%- for card in cards %}
 {%- assign first_char = card.title | slice: 0, 1 | upcase -%}
+{%- if first_char == '"' -%}
+{%- assign first_char = "&quot;" -%}
+{%- endif -%}
 {%- if first_char != current_letter -%}
 {% unless forloop.first %}</ul>{% endunless %}
 <h2 id="{{first_char}}">{{first_char}}</h2>
