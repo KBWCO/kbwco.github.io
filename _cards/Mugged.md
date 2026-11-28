@@ -14,5 +14,12 @@ effects:
   Lose $200
 flavor-text: |-
   You got mugged going to work.
+lore: |-
+  Anytime someone's gonna do a real mugging, they gotta get a santa hat, spray paint it black, and cut the white ball off the end and wear it. They also gotta have a brown gun and no face covering. The proper response when being mugged is to pretend you're singing YMCA, but with a U instead.
+
+  A true mugger will cave if you offer them a New Car... it's in the official handbook.
+trivia: 
+- text: |-
+    Logan made this card likely to have another way to trigger Brett's Debt Collectors.
 ---
 Some actual info about this thing TBA.

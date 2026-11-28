@@ -112,10 +112,18 @@ layout: default
     </table>
 </div>
 {{content}}
+{%- assign alt-has-lore = false -%}
+{%- assign alt-has-trivia = false -%}
 {% if page.alternates %}
 <h2 id="alternates">Alternates</h2>
 <div class="alt-infoboxes">
 {% for alt in page.alternates %}
+{%- if alt.lore -%}
+{%- assign alt-has-lore = true -%}
+{%- endif -%}
+{%- if alt.trivia -%}
+{%- assign alt-has-trivia = true -%}
+{%- endif -%}
 <div class="alt-infobox">
     <div class="infobox-title">{{alt.title}}</div>
     {% if alt.image.path or alt.image.computer-path -%}
@@ -224,3 +232,31 @@ layout: default
 {% endfor %}
 </div>
 {% endif %}
+{%- if page.lore or alt-has-lore %}
+<h2 id="lore">Lore</h2>
+{%- if page.lore -%}
+{{ page.lore | markdownify }}
+{%- endif -%}
+{%- if alt-has-lore -%}
+{%- for alt in page.alternates -%}
+{%- if alt.lore -%}
+<h3 id="{{alt.set.name | downcase}}-set-{{alt.set.number}}-lore">{{alt.set.name}} Set {{alt.set.number}}</h3>
+{{ alt.lore | markdownify }}
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+{%- endif %}
+{%- if page.trivia or alt-has-trivia %}
+<h2 id="trivia">Trivia</h2>
+{%- if page.trivia -%}
+{% include bullet-list.html items=page.trivia %}
+{%- endif -%}
+{%- if alt-has-trivia -%}
+{%- for alt in page.alternates -%}
+{%- if alt.trivia -%}
+<h3 id="{{alt.set.name | downcase}}-set-{{alt.set.number}}-trivia">{{alt.set.name}} Set {{alt.set.number}}</h3>
+{% include bullet-list.html items=alt.trivia %}
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+{%- endif %}
