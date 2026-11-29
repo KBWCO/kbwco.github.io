@@ -1,7 +1,11 @@
 ---
 title: Cards
-note: This is the alphabetical listing of all cards. To find cards by set, see the
-  [Sets page](/sets.html).
+note: |- 
+  This is the alphabetical listing of all cards. To find cards by set, see the [Sets page](/sets.html).
+
+  To see cards by chronological order / per game, see the [Chronological Cards page](/chronological-cards.html).
+
+  To see cards by set listing, see the [Cards by Set page](/cards-by-set.html).
 ---
 {%- assign cards = site.cards | sort_natural: "title" -%}
 {%- assign current_letter = "" -%}

@@ -23,6 +23,8 @@ Main page: [Sets](/sets.html)
 
 ## Cards
 Main page: [Cards](/cards.html)
+
+Also: [Cards by Game / Chronological](/chronological-cards.html) and [Cards by Set](/cards-by-set.html)
 {% for card in site.cards -%}
 * [{{card.title}}]({{card.url}})
 {% endfor %}
