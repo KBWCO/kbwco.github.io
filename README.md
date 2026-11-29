@@ -15,7 +15,7 @@ I've played a bunch of games of 1000 Blank White Cards with my friends and that
 information is being added here over time. Feel free to look at it to get your 
 own ideas of how to play and cards to make.
 
-This site includes information about [how to play](/basics/GameplayBasics.html), 
+This site includes information about [how the game works](/mechanics.html), 
 [games I played with friends](/games.html), 
 [cards me and my friends made](/cards.html), and more info related to those cards 
 and how they are meant to be played.

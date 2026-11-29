@@ -10,7 +10,7 @@ collections:
     output: true
   games:
     output: true
-  basics:
+  mechanics:
     output: true
   players:
     output: true
@@ -38,7 +38,7 @@ defaults:
       layout: "game"
   - scope:
       path: ""
-      type: "basics"
+      type: "mechanics"
     values:
       layout: "default"
   - scope:
