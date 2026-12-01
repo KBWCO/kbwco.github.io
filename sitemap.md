@@ -4,9 +4,12 @@ note: This is a listing of all the pages on here.
 ---
 [Home/About](/)
 
-## Basics
-{% for basic in site.basics -%}
-* [{{basic.title}}]({{basic.url}})
+[Statistics](/statistics.html)
+
+## Mechanics
+Main page: [Mechanics](/mechanics.html)
+{% for mechanic in site.mechanics -%}
+* [{{mechanic.title}}]({{mechanic.url}})
 {% endfor %}
 
 ## Categories
