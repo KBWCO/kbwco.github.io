@@ -17,11 +17,11 @@ flavor-text: |-
 lore: |-
   Everyone knows free parking exists somewhere, it's just not labelled on any actual maps, because then no one would make money. Since you gotta find it yourself, you gotta buy more gas to cover the loop-de-loops you did.
 
-  Unfortunately, you can't use Google Maps if you didn't learn your directions.
+  Unfortunately, you can't use Google Maps if you [didn't learn your directions](/cards/Didnt-Learn-Directions.html).
 
-  Instead of paying for gas, you could just get a New Car and save the trouble...
+  Instead of paying for gas, you could just get a [New Car](/cards/New-Car.html) and save the trouble...
 trivia: 
 - text: |-
-    Since Brett had Debt Collectors in his cards, Logan decided to make Google Maps in order to have a card that actually effects Debt Collectors.
+    Since [Brett](/players/Brett.html) had [Debt Collectors](/cards/Debt-Collectors.html) in [his cards](/sets/Flakys-Cards.html), [Logan](/players/Logan.html) decided to make Google Maps in order to have a card that actually effects [Debt Collectors](/cards/Debt-Collectors.html).
 ---
 Some actual info about this thing TBA.

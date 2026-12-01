@@ -1,7 +1,7 @@
 <ul>
     {% for item in include.items %}
     <li>
-        {{item.text}}
+        {{ item.text | markdownify }}
         {% if item.children %}
             {% include bullet-list.html items=item.children %}
         {% endif %}

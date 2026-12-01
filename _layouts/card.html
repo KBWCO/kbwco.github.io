@@ -78,7 +78,7 @@ layout: default
             <td>
                 <ul>
                 {% for effect in page.effects -%}
-                <li>{{effect}}</li>
+                <li>{{ effect | markdownify | remove: '<p>' | remove: '</p>' }}</li>
                 {% endfor -%}
                 </ul>
             </td>
@@ -86,13 +86,13 @@ layout: default
         {% if page.flavor-text -%}
         <tr>
             <th>Flavor Text</th>
-            <td>{{page.flavor-text}}</td>
+            <td>{{ page.flavor-text | markdownify | remove: '<p>' | remove: '</p>' }}</td>
         </tr>
         {%- endif %}
         {% if page.extra-text -%}
         <tr>
             <th>Extra Text</th>
-            <td>{{page.extra-text}}</td>
+            <td>{{ page.extra-text | markdownify | remove: '<p>' | remove: '</p>' }}</td>
         </tr>
         {%- endif %}
         <tr>
@@ -195,7 +195,7 @@ layout: default
             <td>
                 <ul>
                     {% for effect in alt.effects -%}
-                    <li>{{effect}}</li>
+                    <li>{{ effect | markdownify | remove: '<p>' | remove: '</p>' }}</li>
                     {% endfor -%}
                 </ul>
             </td>
@@ -204,13 +204,13 @@ layout: default
         {%- if alt.flavor-text -%}
         <tr>
             <th>Flavor Text</th>
-            <td>{{alt.flavor-text | markdownify}}</td>
+            <td>{{alt.flavor-text | markdownify | remove: '<p>' | remove: '</p>' }}</td>
         </tr>
         {%- endif -%}
         {% if alt.extra-text -%}
         <tr>
             <th>Extra Text</th>
-            <td>{{alt.extra-text | markdownify}}</td>
+            <td>{{alt.extra-text | markdownify | remove: '<p>' | remove: '</p>' }}</td>
         </tr>
         {%- endif %}
         <tr>

@@ -15,9 +15,9 @@ effects:
 flavor-text: |-
   We should make some new cards already.
 lore: |-
-  Based on this picture, anyone who plays 1000 Blank White Cards is bald. Also the cards are fairly big, being the length of Brett's arm. Also the cards are obviously made in pencil and they float in mid-air as we create them.
+  Based on this picture, anyone who plays 1000 Blank White Cards is bald. Also the cards are fairly big, being the length of [Brett's](/players/Brett.html) arm. Also the cards are obviously made in pencil and they float in mid-air as we create them.
 trivia: 
 - text: |-
-    This card was made by Logan because him and Brett weren't making new cards for a while in their first game.
+    This card was made by [Logan](/players/Logan.html) because him and [Brett](/players/Brett.html) weren't making new cards for a while in their [first game](/games/Game-1.html).
 ---
 Some actual info about this thing TBA.

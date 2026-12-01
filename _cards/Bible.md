@@ -18,13 +18,13 @@ effects:
 flavor-text: |-
   "All Scripture is God-breathed and profitable"
 lore: |-
-  It’s said that every Bible that comes into existence has been summoned here by God, descending from Heaven in a spotlight and shimmering brighter than the Sun. Unfortunately, only skilled Bible warriors (Level 250) are able to use this skill.
+  It’s said that every Bible that comes into existence has been summoned here by [God](/cards/God.html), descending from Heaven in a spotlight and shimmering brighter than the Sun. Unfortunately, only skilled Bible warriors (Level 250) are able to use this skill.
 
-  Having an actual Bible at a Bible study helps out tremendously as we’ve been informed.
+  Having an actual Bible at a [Bible study](/cards/Bible-Study.html) helps out tremendously as we’ve been informed.
 
-  Unfortunately, Satan and The Golden Compass have a goal of removing all Bibles from existence.
+  Unfortunately, [Satan](/cards/Satan.html) and [The Golden Compass](/cards/The-Golden-Compass.html) have a goal of removing all Bibles from existence.
 trivia: 
 - text: |-
-    This card was still made before the idea of categories existed, but it was better about it than any card before it.
+    This card was still made before the idea of [categories](/categories.html) existed, but it was better about it than any card before it.
 ---
 Some actual info about this thing TBA.
