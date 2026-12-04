@@ -7,3 +7,4 @@ Trigger types refer to different ways cards are "triggered" in the game. "Trigge
 | :---: | :---: | :---: |
 | **Field** | Frolic | Develop |
 | **Not Field** | Work | Deliver |
+
